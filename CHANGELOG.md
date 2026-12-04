@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.39.0](https://github.com/marlon-bento/v-sistec-features/compare/v1.38.7...v1.39.0) (2026-12-04)
+
+
+### Features
+
+* melhoria em temas de alto contraste, e adição de animações ([17c880d](https://github.com/marlon-bento/v-sistec-features/commit/17c880db6d28081c91fd818dfdb034b5f2f2534e))
+
 ## [1.38.7](https://github.com/marlon-bento/v-sistec-features/compare/v1.38.6...v1.38.7) (2026-11-27)
 
 
