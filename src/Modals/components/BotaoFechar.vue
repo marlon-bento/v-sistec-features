@@ -43,7 +43,7 @@ function aoClicar(evento: MouseEvent) {
 .btn-fechar {
     background: transparent;
     border: none;
-    font-size: 24px;
+    font-size: 1.5rem;
     color: var(--text-secondary, var(--tblr-secondary, #64748b));
     cursor: pointer;
     line-height: 1;

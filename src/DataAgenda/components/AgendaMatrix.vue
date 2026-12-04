@@ -289,18 +289,18 @@ const diasProcessados = computed(() => {
 
 .barra-filtros { padding: 12px 24px; background-color: var(--bg-primary); border-bottom: 1px solid var(--border-light); flex-shrink: 0; }
 .dropdown-container { position: relative; display: inline-block; }
-.btn-dropdown { display: flex; align-items: center; gap: 10px; background: var(--bg-secondary); border: 1px solid var(--border-light); padding: 8px 16px; border-radius: 8px; color: var(--text-primary); font-weight: 600; font-size: 13px; cursor: pointer; transition: all 0.2s ease; }
+.btn-dropdown { display: flex; align-items: center; gap: 10px; background: var(--bg-secondary); border: 1px solid var(--border-light); padding: 8px 16px; border-radius: 8px; color: var(--text-primary); font-weight: 600; font-size: 10.8125rem; cursor: pointer; transition: all 0.2s ease; }
 .btn-dropdown:hover { background: var(--bg-hover); border-color: var(--border-editor); }
 .icone-seta { transition: transform 0.2s ease; }
 .icone-seta.girado { transform: rotate(180deg); }
 .backdrop-invisivel { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 40; }
 .dropdown-menu { position: absolute; top: 100%; left: 0; margin-top: 8px; width: 260px; background: var(--bg-modal); border: 1px solid var(--border-light); border-radius: 10px; box-shadow: var(--shadow-float); z-index: 50; display: flex; flex-direction: column; overflow: hidden; }
 .dropdown-acoes { display: flex; border-bottom: 1px solid var(--border-light); background: var(--bg-secondary); }
-.btn-acao { flex: 1; padding: 10px; background: transparent; border: none; font-size: 12px; font-weight: 600; color: var(--color-brand); cursor: pointer; transition: background 0.2s; }
+.btn-acao { flex: 1; padding: 10px; background: transparent; border: none; font-size: 0.75rem; font-weight: 600; color: var(--color-brand); cursor: pointer; transition: background 0.2s; }
 .btn-acao:hover { background: var(--color-brand-light); }
 .btn-acao:first-child { border-right: 1px solid var(--border-light); }
 .dropdown-lista { max-height: 250px; overflow-y: auto; padding: 8px; display: flex; flex-direction: column; gap: 2px; }
-.dropdown-item { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-primary); transition: background 0.2s; }
+.dropdown-item { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 6px; cursor: pointer; font-size: 0.8125rem; font-weight: 500; color: var(--text-primary); transition: background 0.2s; }
 .dropdown-item:hover { background: var(--bg-hover); }
 .dropdown-item.ativo { background: var(--color-brand-light); color: var(--color-brand); }
 .checkbox-estiloso { appearance: none; -webkit-appearance: none; width: 16px; height: 16px; border: 2px solid var(--border-editor); border-radius: 4px; display: grid; place-content: center; cursor: pointer; transition: all 0.2s ease; background: var(--bg-primary); flex-shrink: 0; }

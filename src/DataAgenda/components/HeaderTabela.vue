@@ -79,6 +79,6 @@ const textoPeriodoTabela = computed(() => {
 .btn-hoje { background: transparent; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 0.9rem; font-weight: 500; color: var(--color-brand); display: flex; align-items: center; gap: 6px; transition: background 0.2s; }
 .btn-hoje:hover { background: var(--color-brand-light); }
 .titulo-periodo { font-weight: 600; font-size: 1.1rem; color: var(--text-primary); text-transform: capitalize; margin-left: 8px; }
-.seletor-recurso { display: flex; align-items: center; font-size: 14px; color: var(--text-secondary); }
+.seletor-recurso { display: flex; align-items: center; font-size: 0.875rem; color: var(--text-secondary); }
 .seletor-recurso select { margin-left: 10px; padding: 6px 12px; border: 1px solid var(--border-light); border-radius: 8px; background-color: var(--bg-primary); color: var(--text-primary); cursor: pointer; }
 </style>

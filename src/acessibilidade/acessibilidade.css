@@ -1,65 +1,133 @@
 /*
 ========
 Tokens globais de acessibilidade da biblioteca v-sistec-features.
-Redefine apenas variaveis CSS (--tblr-*) e filtros de leitura no elemento raiz,
-sem sobrescrever classes estruturais da aplicacao consumidora.
+Define o contrato oficial de cores do modo Alto Contraste (WCAG AAA >= 7:1)
+via variaveis --sistec-ac-* e propaga automaticamente para Tabler (--tblr-*),
+Bootstrap (--bs-*) e tokens internos da biblioteca (_palettes.scss).
 ========
 */
 
-/* Modo Alto Contraste: apenas tokens nativos do Tabler e variaveis semanticas */
-html[data-acessibilidade-contraste="alto"] {
+/* =========================================================================
+   1. CONTRATO PUBLICO DE CORES DO ALTO CONTRASTE (WCAG AAA >= 7:1)
+   Para customizar na aplicacao consumidora, basta sobrescrever qualquer
+   variavel --sistec-ac-* dentro de html[data-acessibilidade-contraste="alto"]
+   apos importar "v-sistec-features/style.css".
+   ========================================================================= */
+html[data-acessibilidade-contraste="alto"],
+html[data-acessibilidade-contraste="alto"][data-bs-theme="light"],
+html[data-acessibilidade-contraste="alto"][data-bs-theme="dark"] {
   color-scheme: dark;
 
-  /* Superficies e fundos */
-  --tblr-body-bg: #000000;
-  --tblr-body-bg-rgb: 0, 0, 0;
-  --tblr-bg-surface: #000000;
-  --tblr-bg-surface-secondary: #0a0a0a;
-  --tblr-bg-surface-tertiary: #141414;
-  --tblr-bg-surface-dark: #000000;
-  --tblr-bg-forms: #000000;
-  --tblr-navbar-bg: #000000;
-  --tblr-card-bg: #000000;
-  --tblr-dropdown-bg: #000000;
-  --tblr-modal-bg: #000000;
-  --tblr-table-bg: #000000;
-  --tblr-table-striped-bg: #111111;
-  --tblr-table-hover-bg: #1a1a1a;
-
-  /* Textos */
-  --tblr-body-color: #ffffff;
-  --tblr-body-color-rgb: 255, 255, 255;
-  --tblr-secondary: #e2e8f0;
-  --tblr-secondary-color: #e2e8f0;
-  --tblr-tertiary-color: #cbd5e1;
-  --tblr-muted: #e2e8f0;
-  --tblr-nav-link-color: #ffffff;
-  --tblr-navbar-color: #ffffff;
-  --tblr-navbar-hover-color: #ffff00;
-  --tblr-navbar-active-color: #ffff00;
+  /* Superficies */
+  --sistec-ac-bg-pagina: #000000;
+  --sistec-ac-bg-superficie: #0e0e11;
+  --sistec-ac-bg-elevado: #18181d;
+  --sistec-ac-bg-hover: #24242c;
 
   /* Bordas */
-  --tblr-border-color: #a3a3a3;
-  --tblr-border-color-translucent: #a3a3a3;
-  --tblr-navbar-border-color: #ffffff;
-  --tblr-card-border-color: #ffffff;
-  --tblr-dropdown-border-color: #ffffff;
+  --sistec-ac-borda: #52525b;
+  --sistec-ac-borda-forte: #a1a1aa;
 
-  /* Acoes e links */
-  --tblr-primary: #ffff00;
-  --tblr-primary-rgb: 255, 255, 0;
-  --tblr-primary-fg: #000000;
-  --tblr-link-color: #ffff00;
-  --tblr-link-hover-color: #00ffff;
-  --tblr-active-color: #000000;
-  --tblr-active-bg: #ffff00;
-  --tblr-secondary-fg: #000000;
+  /* Textos */
+  --sistec-ac-texto: #ffffff;
+  --sistec-ac-texto-secundario: #d4d4d8;
+  --sistec-ac-texto-inverso: #000000;
+
+  /* Botoes primarios (branco invertido: 21:1) */
+  --sistec-ac-btn-primario-bg: #ffffff;
+  --sistec-ac-btn-primario-texto: #000000;
+  --sistec-ac-btn-primario-hover-bg: #fde047;
+  --sistec-ac-btn-primario-hover-texto: #000000;
+
+  /* Botoes secundarios (contorno de alto contraste) */
+  --sistec-ac-btn-secundario-bg: #0e0e11;
+  --sistec-ac-btn-secundario-texto: #ffffff;
+  --sistec-ac-btn-secundario-borda: #ffffff;
+
+  /* Semantica de interacao (todos >= 7.6:1 sobre #000000) */
+  --sistec-ac-link: #7dd3fc;
+  --sistec-ac-foco: #fde047;
+  --sistec-ac-status: #5eead4;
+  --sistec-ac-erro: #ff6b6b;
+
+  /* =======================================================================
+     2. PROPAGACAO AUTOMATICA PARA TABLER (--tblr-*) E BOOTSTRAP (--bs-*)
+     ======================================================================= */
+  --tblr-body-bg: var(--sistec-ac-bg-pagina);
+  --tblr-body-bg-rgb: 0, 0, 0;
+  --tblr-bg-surface: var(--sistec-ac-bg-superficie);
+  --tblr-bg-surface-secondary: var(--sistec-ac-bg-elevado);
+  --tblr-bg-surface-tertiary: var(--sistec-ac-bg-hover);
+  --tblr-bg-surface-dark: var(--sistec-ac-bg-pagina);
+  --tblr-bg-forms: var(--sistec-ac-bg-superficie);
+  --tblr-navbar-bg: var(--sistec-ac-bg-pagina);
+  --tblr-card-bg: var(--sistec-ac-bg-superficie);
+  --tblr-dropdown-bg: var(--sistec-ac-bg-superficie);
+  --tblr-modal-bg: var(--sistec-ac-bg-superficie);
+  --tblr-table-bg: var(--sistec-ac-bg-superficie);
+  --tblr-table-striped-bg: var(--sistec-ac-bg-elevado);
+  --tblr-table-hover-bg: var(--sistec-ac-bg-hover);
+
+  --tblr-body-color: var(--sistec-ac-texto);
+  --tblr-body-color-rgb: 255, 255, 255;
+  --tblr-secondary: var(--sistec-ac-texto-secundario);
+  --tblr-secondary-color: var(--sistec-ac-texto-secundario);
+  --tblr-tertiary-color: var(--sistec-ac-texto-secundario);
+  --tblr-muted: var(--sistec-ac-texto-secundario);
+  --tblr-nav-link-color: var(--sistec-ac-texto);
+  --tblr-navbar-color: var(--sistec-ac-texto);
+  --tblr-navbar-hover-color: var(--sistec-ac-link);
+  --tblr-navbar-active-color: var(--sistec-ac-foco);
+
+  --tblr-border-color: var(--sistec-ac-borda-forte);
+  --tblr-border-color-translucent: var(--sistec-ac-borda-forte);
+  --tblr-navbar-border-color: var(--sistec-ac-borda-forte);
+  --tblr-card-border-color: var(--sistec-ac-borda-forte);
+  --tblr-dropdown-border-color: var(--sistec-ac-borda-forte);
+
+  --tblr-primary: var(--sistec-ac-btn-primario-bg);
+  --tblr-primary-rgb: 255, 255, 255;
+  --tblr-primary-fg: var(--sistec-ac-btn-primario-texto);
+  --tblr-link-color: var(--sistec-ac-link);
+  --tblr-link-hover-color: var(--sistec-ac-foco);
+  --tblr-active-color: var(--sistec-ac-btn-primario-texto);
+  --tblr-active-bg: var(--sistec-ac-btn-primario-bg);
+  --tblr-secondary-fg: var(--sistec-ac-btn-primario-texto);
+  --tblr-danger: var(--sistec-ac-erro);
+  --tblr-success: var(--sistec-ac-status);
+
+  --bs-body-bg: var(--sistec-ac-bg-pagina);
+  --bs-body-color: var(--sistec-ac-texto);
+  --bs-border-color: var(--sistec-ac-borda-forte);
+
+  /* =======================================================================
+     3. PROPAGACAO AUTOMATICA PARA TOKENS INTERNOS (_palettes.scss / DataAgenda)
+     ======================================================================= */
+  --bg-primary: var(--sistec-ac-bg-superficie);
+  --bg-secondary: var(--sistec-ac-bg-elevado);
+  --bg-hover: var(--sistec-ac-bg-hover);
+  --bg-modal: var(--sistec-ac-bg-superficie);
+  --border-light: var(--sistec-ac-borda);
+  --border-editor: var(--sistec-ac-borda-forte);
+  --border-focus: var(--sistec-ac-foco);
+  --text-primary: var(--sistec-ac-texto);
+  --text-secondary: var(--sistec-ac-texto-secundario);
+  --text-placeholder: var(--sistec-ac-texto-secundario);
+  --text-inverse: var(--sistec-ac-texto-inverso);
+  --color-brand: var(--sistec-ac-btn-primario-bg);
+  --color-brand-light: var(--sistec-ac-bg-hover);
+  --color-success: var(--sistec-ac-status);
+  --color-danger: var(--sistec-ac-erro);
+  --color-error-inputs: var(--sistec-ac-erro);
+  --shadow-sm: none;
+  --shadow-float: none;
 }
 
 /* Foco visivel por teclado */
-html[data-acessibilidade-contraste="alto"] *:focus-visible {
-  outline: 3px solid #00ffff;
-  outline-offset: 2px;
+html[data-acessibilidade-contraste="alto"] :focus-visible {
+  outline: 2px solid var(--sistec-ac-foco) !important;
+  outline-offset: 2px !important;
+  box-shadow: none !important;
 }
 
 /* Filtros globais de leitura */
@@ -67,11 +135,10 @@ html[data-acessibilidade-cinza="true"] {
   filter: grayscale(100%);
 }
 
-
 html[data-acessibilidade-destacar-links="true"] a {
   text-decoration: underline !important;
   text-underline-offset: 3px !important;
   font-weight: 700 !important;
-  outline: 2px solid var(--tblr-primary);
+  outline: 2px solid var(--sistec-ac-foco, var(--tblr-primary));
   border-radius: 3px;
 }

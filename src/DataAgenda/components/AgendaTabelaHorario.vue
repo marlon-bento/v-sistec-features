@@ -213,7 +213,7 @@ const estruturaGradeHorario = computed(() => {
   padding: 10px 20px;
   background: var(--bg-primary);
   border-bottom: 1px solid var(--border-light);
-  font-size: 13.5px;
+  font-size: 0.8438rem;
   font-weight: 600;
   color: var(--text-primary);
   flex-shrink: 0;
@@ -231,7 +231,7 @@ const estruturaGradeHorario = computed(() => {
 
 .dica-arrasto {
   margin-left: auto;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--text-secondary);
 }

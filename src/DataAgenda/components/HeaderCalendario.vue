@@ -151,7 +151,7 @@ const textoPeriodo = computed(() => {
 .seletor-recurso { 
     display: flex; 
     align-items: center; 
-    font-size: 14px; 
+    font-size: 0.875rem; 
     color: var(--text-secondary); 
 }
 .seletor-recurso select { 

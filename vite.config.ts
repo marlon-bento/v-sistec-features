@@ -49,6 +49,10 @@ export default defineConfig({
         UploadArquivos: resolve(__dirname, 'src/UploadArquivos/index.ts'),
         Midia: resolve(__dirname, 'src/Midia/index.ts'),
         localStorage: resolve(__dirname, 'src/localStorage/index.ts'),
+        animations: resolve(__dirname, 'src/animations/index.ts'),
+        'acessibilidade/guard': resolve(__dirname, 'src/acessibilidade/guard/index.ts'),
+        'acessibilidade/dom': resolve(__dirname, 'src/acessibilidade/guard/auditor-dom.ts'),
+        'acessibilidade/vitest': resolve(__dirname, 'src/acessibilidade/guard/vitest.ts'),
       },
       name: 'VSistecFeatures',
       formats: ['es'] // 'es' (ES Module) é o mais importante para Vite
@@ -62,7 +66,9 @@ export default defineConfig({
         'v-required',
         'pinia',
         'vue-toastification',
-        /^v-required\/.*/
+        /^v-required\/.*/,
+        'vitest',
+        /^node:/
       ],
       output: {
         entryFileNames: '[name].js',

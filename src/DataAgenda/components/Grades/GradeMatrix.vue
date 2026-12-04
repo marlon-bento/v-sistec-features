@@ -236,7 +236,7 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 12.5px;
+  font-size: 0.7813rem;
   text-align: center;
 }
 
@@ -288,7 +288,7 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
 }
 
 .titulo-bloco-principal {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 800;
   letter-spacing: 0.3px;
   line-height: 1.2;
@@ -296,14 +296,14 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
 }
 
 .subtitulo-bloco-principal {
-  font-size: 10.5px;
+  font-size: 0.6563rem;
   font-weight: 700;
   opacity: 0.9;
 }
 
 .th-subbloco {
   color: #111827 !important;
-  font-size: 11px !important;
+  font-size: 0.6875rem !important;
   font-weight: 700 !important;
   height: 26px !important;
   padding: 2px 4px !important;
@@ -330,7 +330,7 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
 
 .hora-topo,
 .hora-base {
-  font-size: 11.5px;
+  font-size: 0.7188rem;
   font-weight: 700;
   color: #111827;
 }
@@ -366,7 +366,7 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
 }
 
 .etiqueta-reserva {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 700;
   color: #111827;
   line-height: 1.25;
@@ -398,7 +398,7 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
 
 .texto-data {
   font-weight: 800;
-  font-size: 13.5px;
+  font-size: 0.8438rem;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
@@ -435,5 +435,10 @@ const controladorArrastoHorizontal = useSelecaoArrasto({
 [data-bs-theme="dark"] .barra-data-full {
   background-color: color-mix(in srgb, var(--color-brand) 50%, black) !important;
   border-color: color-mix(in srgb, var(--color-brand) 70%, black) !important;
+}
+html[data-acessibilidade-contraste="alto"] .barra-data-full {
+  background-color: var(--sistec-ac-bg-elevado) !important;
+  color: var(--sistec-ac-texto) !important;
+  border-color: var(--sistec-ac-borda-forte) !important;
 }
 </style>

@@ -236,4 +236,8 @@ html[data-acessibilidade-contraste="alto"] .sistec-pagination .page-estilo:hover
   border-color: #ffff00 !important;
   color: #000000 !important;
 }
+html[data-acessibilidade-contraste="alto"] .page-select {
+  background-color: var(--sistec-ac-btn-primario-bg) !important;
+  color: var(--sistec-ac-btn-primario-texto) !important;
+}
 </style>

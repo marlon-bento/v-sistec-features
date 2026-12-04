@@ -299,7 +299,7 @@ function confirmarAcao() {
 
 .modal-title {
     margin: 0;
-    font-size: 16px;
+    font-size: 1rem;
     color: var(--text-primary, var(--tblr-body-color, #1e293b));
     font-weight: 600;
 }
@@ -340,7 +340,7 @@ function confirmarAcao() {
     border: none;
     color: var(--color-brand, var(--tblr-primary, #206bc4));
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     cursor: pointer;
     padding: 8px 16px;
     border-radius: 6px;
@@ -359,7 +359,7 @@ function confirmarAcao() {
 .btn-salvar-base {
     border: none;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     cursor: pointer;
     padding: 8px 24px;
     border-radius: 6px;
@@ -373,5 +373,10 @@ function confirmarAcao() {
 .btn-salvar-base:disabled {
     opacity: 0.6;
     cursor: not-allowed;
+}
+</style>
+<style>
+[data-bs-theme="dark"] .btn-cancelar-base {
+  color: var(--tblr-body-color, #f8fafc);
 }
 </style>

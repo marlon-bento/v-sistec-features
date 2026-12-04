@@ -80,7 +80,7 @@ defineEmits<{
 }
 
 .aviso-validar {
-    font-size: 12px;
+    font-size: 0.75rem;
     color: var(--color-danger);
     font-weight: 600;
 }
@@ -90,7 +90,7 @@ defineEmits<{
     border: 1px solid var(--color-danger);
     color: var(--color-danger);
     font-weight: 600;
-    font-size: 13px;
+    font-size: 0.8125rem;
     cursor: pointer;
     padding: 6px 12px;
     border-radius: 6px;
@@ -106,7 +106,7 @@ defineEmits<{
     border: 1px solid var(--border-light);
     color: var(--text-primary);
     font-weight: 600;
-    font-size: 13px;
+    font-size: 0.8125rem;
     cursor: pointer;
     padding: 6px 12px;
     border-radius: 6px;
@@ -122,7 +122,7 @@ defineEmits<{
     border: none;
     color: var(--color-brand);
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     cursor: pointer;
     padding: 8px 16px;
     border-radius: 6px;
@@ -138,7 +138,7 @@ defineEmits<{
     border: none;
     color: var(--text-inverse);
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     cursor: pointer;
     padding: 8px 24px;
     border-radius: 6px;

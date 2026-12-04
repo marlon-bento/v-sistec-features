@@ -76,18 +76,18 @@ defineEmits<{
 <style scoped>
 .resumo-horario-box { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 8px; background: var(--bg-secondary); border: 1px solid var(--border-light); flex-shrink: 0; }
 .resumo-horario-textos { display: flex; flex-direction: column; gap: 2px; }
-.resumo-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-secondary); }
-.resumo-dia { font-size: 14px; font-weight: 700; color: var(--text-primary); }
-.resumo-horas { font-size: 13px; font-weight: 600; color: var(--color-brand); }
-.btn-toggle-ajuste { background: var(--bg-primary); border: 1px solid var(--border-light); color: var(--text-primary); font-weight: 600; font-size: 12.5px; padding: 7px 12px; border-radius: 6px; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
+.resumo-label { font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-secondary); }
+.resumo-dia { font-size: 0.875rem; font-weight: 700; color: var(--text-primary); }
+.resumo-horas { font-size: 0.8125rem; font-weight: 600; color: var(--color-brand); }
+.btn-toggle-ajuste { background: var(--bg-primary); border: 1px solid var(--border-light); color: var(--text-primary); font-weight: 600; font-size: 0.7813rem; padding: 7px 12px; border-radius: 6px; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
 .btn-toggle-ajuste:hover { background: var(--bg-hover); border-color: var(--color-brand); color: var(--color-brand); }
 .painel-ajuste-horario { display: flex; flex-direction: column; gap: 12px; padding: 12px 14px; border-radius: 8px; background: var(--bg-secondary); border: 1px dashed var(--border-light); flex-shrink: 0; }
 .form-row-lado-a-lado { display: flex; flex-direction: row; gap: 12px; }
 .metade { flex: 1; min-width: 0; }
 .form-group { display: flex; flex-direction: column; gap: 6px; }
-.form-group label { font-size: 13px; color: var(--text-secondary); font-weight: 500; }
-.nota-data-bloqueada { font-size: 11.5px; color: #d97706; font-weight: 600; margin-left: 4px; }
+.form-group label { font-size: 0.8125rem; color: var(--text-secondary); font-weight: 500; }
+.nota-data-bloqueada { font-size: 0.7188rem; color: #d97706; font-weight: 600; margin-left: 4px; }
 .form-group input[type="date"],
-.form-group input[type="time"] { width: 100%; padding: 10px; border: 1px solid var(--border-light); background: var(--bg-primary); border-radius: 6px; font-size: 14px; color: var(--text-primary); box-sizing: border-box; }
+.form-group input[type="time"] { width: 100%; padding: 10px; border: 1px solid var(--border-light); background: var(--bg-primary); border-radius: 6px; font-size: 0.875rem; color: var(--text-primary); box-sizing: border-box; }
 .form-group input:disabled { background-color: var(--bg-secondary); color: var(--text-secondary); cursor: not-allowed; opacity: 0.8; }
 </style>

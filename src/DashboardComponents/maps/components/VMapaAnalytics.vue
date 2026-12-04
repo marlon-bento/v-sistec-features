@@ -546,7 +546,7 @@ onUnmounted(() => {
 
 .btn-zoom-mapa:hover {
   background: color-mix(in srgb, var(--tblr-primary, #206bc4) 28%, transparent);
-  color: var(--tblr-primary, #206bc4);
+  color: color-mix(in srgb, var(--tblr-primary, #206bc4) 72%, black);
 }
 
 .btn-zoom-mapa:active {
@@ -684,5 +684,15 @@ html[data-acessibilidade-contraste="alto"] .progress-custom {
   height: 5px;
   background: #333333;
   border: none;
+}
+
+[data-bs-theme="dark"] .btn-zoom-mapa:hover {
+  background: color-mix(in srgb, var(--tblr-primary, #206bc4) 32%, transparent);
+  color: var(--tblr-body-color, #f8fafc);
+}
+
+html[data-acessibilidade-contraste="alto"] .btn-zoom-mapa:hover {
+  background: var(--sistec-ac-btn-primario-bg, #ffffff);
+  color: var(--sistec-ac-btn-primario-texto, #000000);
 }
 </style>

@@ -69,7 +69,23 @@
       "import": "./dist/toast.js"
     },
     "./style.css": "./dist/v-sistec-features.css",
-    "./dist/style.css": "./dist/v-sistec-features.css"
+    "./dist/style.css": "./dist/v-sistec-features.css",
+    "./acessibilidade/guard": {
+      "types": "./dist/acessibilidade/guard/index.d.ts",
+      "import": "./dist/acessibilidade/guard.js"
+    },
+    "./acessibilidade/dom": {
+      "types": "./dist/acessibilidade/guard/auditor-dom.d.ts",
+      "import": "./dist/acessibilidade/dom.js"
+    },
+    "./acessibilidade/vitest": {
+      "types": "./dist/acessibilidade/guard/vitest.d.ts",
+      "import": "./dist/acessibilidade/vitest.js"
+    },
+    "./animations": {
+      "types": "./dist/animations.d.ts",
+      "import": "./dist/animations.js"
+    }
   },
   "scripts": {
     "dev": "vite",

@@ -593,7 +593,7 @@ onUnmounted(() => {
     height: 38px;
     border-radius: 50%;
     border: 1px solid rgba(255, 255, 255, 0.22);
-    background: rgba(15, 23, 42, 0.55);
+    background-color: rgba(15, 23, 42, 0.75);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     color: #ffffff;

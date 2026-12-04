@@ -161,14 +161,14 @@ defineExpose({
 }
 
 .nome-dia {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--text-secondary);
   margin-bottom: 2px;
   font-weight: 500;
 }
 
 .numero-dia {
-  font-size: 22px;
+  font-size: 1.375rem;
   color: var(--text-primary);
   font-weight: 400;
   width: 36px;
@@ -284,5 +284,13 @@ defineExpose({
 
 :deep(.vuecal__cell::before) {
   border-color: var(--border-light) !important;
+}
+</style>
+<style>
+html[data-acessibilidade-contraste="alto"] .vuecal__event.reserva-bloqueada {
+  background-color: var(--sistec-ac-bg-elevado) !important;
+  color: var(--sistec-ac-texto) !important;
+  border-color: var(--sistec-ac-borda-forte) !important;
+  opacity: 1 !important;
 }
 </style>

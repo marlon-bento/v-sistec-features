@@ -193,7 +193,7 @@ defineExpose({ irParaHoje });
 :deep(.calendario-mini .vuecal__cell-date) {
   width: 26px !important;
   height: 26px !important;
-  font-size: 12px !important;
+  font-size: 0.75rem !important;
   line-height: 26px !important;
   padding: 0 !important;
   display: flex !important;

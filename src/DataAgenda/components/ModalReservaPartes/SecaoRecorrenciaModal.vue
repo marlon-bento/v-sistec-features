@@ -78,7 +78,7 @@ defineEmits<{
 }
 
 .recorrencia-titulo {
-    font-size: 13.5px;
+    font-size: 0.8438rem;
     font-weight: 600;
     color: var(--text-primary);
 }
@@ -92,7 +92,7 @@ defineEmits<{
 }
 
 .recorrencia-dica {
-    font-size: 12px;
+    font-size: 0.75rem;
     color: var(--text-secondary);
     line-height: 1.4;
 }
@@ -104,7 +104,7 @@ defineEmits<{
 }
 
 .form-group label {
-    font-size: 13px;
+    font-size: 0.8125rem;
     color: var(--text-secondary);
     font-weight: 500;
 }
@@ -115,7 +115,7 @@ defineEmits<{
     border: 1px solid var(--border-light);
     background: var(--bg-primary);
     border-radius: 6px;
-    font-size: 14px;
+    font-size: 0.875rem;
     color: var(--text-primary);
     box-sizing: border-box;
     transition: border-color 0.2s;

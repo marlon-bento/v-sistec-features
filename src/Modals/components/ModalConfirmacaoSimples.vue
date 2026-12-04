@@ -281,13 +281,13 @@ function confirmarAcao() {
 }
 
 .modal-titulo-simples {
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 600;
     color: var(--text-primary, var(--tblr-body-color, #1e293b));
 }
 
 .modal-descricao-simples {
-    font-size: 14px;
+    font-size: 0.875rem;
     color: var(--text-secondary, var(--tblr-secondary, #64748b));
 }
 

@@ -183,7 +183,7 @@ const controladorArrastoVertical = useSelecaoArrasto({
   width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
-  font-size: 12.5px;
+  font-size: 0.7813rem;
   text-align: center;
 }
 
@@ -215,11 +215,11 @@ const controladorArrastoVertical = useSelecaoArrasto({
 }
 
 .th-cabecalho-especifico {
-  background-color: #808080 !important;
+  background-color: #52525b !important;
   color: #FFFFFF !important;
   font-weight: 800;
   padding: 8px 6px;
-  border: 1px solid #666666;
+  border: 1px solid #3f3f46;
   letter-spacing: 0.4px;
   position: sticky;
   top: 0;
@@ -227,12 +227,12 @@ const controladorArrastoVertical = useSelecaoArrasto({
 }
 
 .th-dia-nome {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.2;
 }
 
 .th-dia-data {
-  font-size: 10.5px;
+  font-size: 0.6563rem;
   font-weight: 600;
   opacity: 0.9;
 }
@@ -259,7 +259,7 @@ const controladorArrastoVertical = useSelecaoArrasto({
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   font-weight: 800;
-  font-size: 13.5px;
+  font-size: 0.8438rem;
   letter-spacing: 1px;
   text-transform: uppercase;
   margin: 0 auto;
@@ -272,7 +272,7 @@ const controladorArrastoVertical = useSelecaoArrasto({
   height: 40px;
   color: #111827 !important;
   font-weight: 700;
-  font-size: 11.5px;
+  font-size: 0.7188rem;
 }
 
 .horas-empilhadas {
@@ -317,7 +317,7 @@ const controladorArrastoVertical = useSelecaoArrasto({
 }
 
 .titulo-reserva-grade {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 700;
   color: #111827;
   line-height: 1.25;
@@ -370,12 +370,19 @@ const controladorArrastoVertical = useSelecaoArrasto({
 [data-bs-theme="dark"] .td-celula-horas,
 [data-bs-theme="dark"] .horas-empilhadas span,
 [data-bs-theme="dark"] .td-slot-agendavel,
-[data-bs-theme="dark"] .titulo-reserva-grade {
+[data-bs-theme="dark"] .titulo-reserva-grade,
+html[data-acessibilidade-contraste="alto"] .td-turno-vertical,
+html[data-acessibilidade-contraste="alto"] .texto-turno-vertical,
+html[data-acessibilidade-contraste="alto"] .td-celula-horas,
+html[data-acessibilidade-contraste="alto"] .horas-empilhadas span,
+html[data-acessibilidade-contraste="alto"] .td-slot-agendavel,
+html[data-acessibilidade-contraste="alto"] .titulo-reserva-grade {
   color: var(--text-primary) !important;
 }
 
-[data-bs-theme="dark"] .slot-ocupado {
-  background-color: #374151 !important;
+[data-bs-theme="dark"] .slot-ocupado,
+html[data-acessibilidade-contraste="alto"] .slot-ocupado {
+  background-color: var(--sistec-ac-bg-elevado, #374151) !important;
   background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.03) 10px, transparent 10px, transparent 20px) !important;
 }
 
@@ -387,5 +394,12 @@ const controladorArrastoVertical = useSelecaoArrasto({
 [data-bs-theme="dark"] .th-cabecalho-especifico {
   background-color: #4b5563 !important;
   border-color: #838a95 !important;
+}
+
+html[data-acessibilidade-contraste="alto"] .th-cabecalho-padrao,
+html[data-acessibilidade-contraste="alto"] .th-cabecalho-especifico {
+  background-color: var(--sistec-ac-bg-elevado) !important;
+  color: var(--sistec-ac-texto) !important;
+  border-color: var(--sistec-ac-borda-forte) !important;
 }
 </style>

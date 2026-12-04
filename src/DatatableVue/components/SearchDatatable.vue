@@ -183,3 +183,10 @@ function searchEnter(): void {
     color: white !important;
 }
 </style>
+
+<style>
+html[data-acessibilidade-contraste="alto"] .selected:hover {
+  background-color: var(--sistec-ac-erro) !important;
+  color: var(--sistec-ac-texto-inverso) !important;
+}
+</style>

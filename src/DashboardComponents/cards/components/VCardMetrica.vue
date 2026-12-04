@@ -221,7 +221,7 @@ const classeBadgeVariacao = computed(() => {
 
 .gatilho-tooltip-metrica:hover,
 .gatilho-tooltip-metrica:focus-visible {
-  color: var(--tblr-primary, #206bc4);
+  color: color-mix(in srgb, var(--tblr-primary, #206bc4) 80%, black);
   background: color-mix(in srgb, var(--tblr-primary, #206bc4) 12%, transparent);
 }
 
@@ -265,5 +265,10 @@ html[data-acessibilidade-contraste="alto"] .icone-metrica-box {
   background: var(--tblr-bg-surface, #000000);
   color: var(--tblr-primary, #ffff00);
   border: 1px solid var(--tblr-border-color, #ffff00);
+}
+[data-bs-theme="dark"] .gatilho-tooltip-metrica:hover,
+[data-bs-theme="dark"] .gatilho-tooltip-metrica:focus-visible {
+  color: var(--tblr-body-color, #f8fafc);
+  background: color-mix(in srgb, var(--tblr-primary, #206bc4) 24%, transparent);
 }
 </style>

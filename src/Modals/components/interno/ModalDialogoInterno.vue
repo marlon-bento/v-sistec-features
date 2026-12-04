@@ -329,14 +329,14 @@ function confirmarAcao() {
 }
 
 .modal-titulo-dialogo {
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 600;
     color: var(--text-primary, var(--tblr-body-color, #1e293b));
 }
 
 .modal-descricao-dialogo {
     color: var(--text-secondary, var(--tblr-secondary, #64748b));
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 1.5;
 }
 

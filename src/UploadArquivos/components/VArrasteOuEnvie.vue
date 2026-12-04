@@ -422,7 +422,7 @@ defineExpose({
   align-items: center;
   justify-content: center;
   margin-bottom: 4px;
-  color: var(--tblr-primary, #206bc4);
+  color: color-mix(in srgb, var(--tblr-primary, #206bc4) 80%, black);
   background: color-mix(in srgb, var(--tblr-primary, #206bc4) 12%, transparent);
   transition: transform 0.2s ease;
 }
@@ -569,8 +569,16 @@ defineExpose({
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--tblr-primary, #206bc4);
+  color: color-mix(in srgb, var(--tblr-primary, #206bc4) 80%, black);
   background: color-mix(in srgb, var(--tblr-primary, #206bc4) 12%, transparent);
   flex-shrink: 0;
+}
+</style>
+
+<style>
+[data-bs-theme="dark"] .icone-upload-circulo,
+[data-bs-theme="dark"] .icone-arquivo-box {
+  color: var(--tblr-body-color, #f8fafc);
+  background: color-mix(in srgb, var(--tblr-primary, #206bc4) 24%, transparent);
 }
 </style>

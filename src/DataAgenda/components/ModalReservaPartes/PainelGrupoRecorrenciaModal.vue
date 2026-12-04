@@ -59,13 +59,20 @@ defineEmits<{
 <style scoped>
 .painel-cuidado-grupo { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; border-radius: 8px; background: color-mix(in srgb, var(--bg-secondary) 90%, #f59e0b); border: 1px solid rgba(245, 158, 11, 0.45); flex-shrink: 0; }
 .cabecalho-cuidado-grupo { display: flex; align-items: center; justify-content: space-between; }
-.badge-alerta-grupo { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; color: #d97706; }
-.descricao-cuidado-grupo { margin: 0; font-size: 12.5px; color: var(--text-primary); line-height: 1.45; }
+.badge-alerta-grupo { font-size: 0.7188rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; color: #d97706; }
+.descricao-cuidado-grupo { margin: 0; font-size: 0.7813rem; color: var(--text-primary); line-height: 1.45; }
 .lista-chips-grupo-edicao { display: flex; flex-wrap: wrap; gap: 6px; max-height: 95px; overflow-y: auto; padding: 2px 0; }
-.chip-data-edicao { font-size: 11.5px; font-weight: 600; padding: 3px 8px; border-radius: 5px; background: var(--bg-primary); border: 1px solid var(--border-light); color: var(--text-primary); }
+.chip-data-edicao { font-size: 0.7188rem; font-weight: 600; padding: 3px 8px; border-radius: 5px; background: var(--bg-primary); border: 1px solid var(--border-light); color: var(--text-primary); }
 .chip-data-edicao.atual { background: var(--color-brand); color: var(--text-inverse); border-color: var(--color-brand); }
-.btn-desvincular-grupo { align-self: flex-start; margin-top: 2px; background: var(--bg-primary); border: 1px solid #d97706; color: #d97706; font-weight: 700; font-size: 12.5px; padding: 7px 12px; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
+.btn-desvincular-grupo { align-self: flex-start; margin-top: 2px; background: var(--bg-primary); border: 1px solid #d97706; color: #d97706; font-weight: 700; font-size: 0.7813rem; padding: 7px 12px; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
 .btn-desvincular-grupo:hover:not(:disabled) { background: rgba(245, 158, 11, 0.14); }
 .btn-desvincular-grupo:disabled { opacity: 0.5; cursor: not-allowed; }
-.banner-desvinculada { padding: 10px 14px; border-radius: 8px; background: rgba(16, 185, 129, 0.12); border: 1px solid var(--color-success); color: var(--color-success); font-size: 12.5px; font-weight: 600; }
+.banner-desvinculada { padding: 10px 14px; border-radius: 8px; background: rgba(16, 185, 129, 0.12); border: 1px solid var(--color-success); color: var(--color-success); font-size: 0.7813rem; font-weight: 600; }
+</style>
+<style>
+html[data-acessibilidade-contraste="alto"] .btn-desvincular-grupo {
+  background: var(--sistec-ac-bg-superficie);
+  border-color: var(--sistec-ac-foco);
+  color: var(--sistec-ac-foco);
+}
 </style>

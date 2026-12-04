@@ -374,45 +374,71 @@ const executarExclusao = async (cancelarTodoGrupo = false) => {
 
 <style scoped>
 .cabecalho-titulo { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.badge-origem { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; letter-spacing: 0.4px; }
+.badge-origem { font-size: 0.6875rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; letter-spacing: 0.4px; }
 .origem-usuario { background: var(--color-brand-light); color: var(--color-brand); }
 .origem-api { background: rgba(16, 185, 129, 0.15); color: var(--color-success); }
-.badge-grupo { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(245, 158, 11, 0.18); color: #d97706; letter-spacing: 0.3px; }
+.badge-grupo {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.18);
+  color: #92400e;
+  letter-spacing: 0.3px;
+}
 .info-linha { display: flex; gap: 12px; }
 .metade { flex: 1; min-width: 0; }
 .info-bloco { display: flex; flex-direction: column; gap: 4px; background: var(--bg-secondary); padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-light); }
 .bloco-recorrencia-detalhes { border-color: rgba(245, 158, 11, 0.4); background: color-mix(in srgb, var(--bg-secondary) 92%, #f59e0b); }
 .cabecalho-bloco-grupo { display: flex; align-items: center; justify-content: space-between; }
-.texto-apoio-grupo { font-size: 12px; color: var(--text-secondary); line-height: 1.4; margin-bottom: 4px; }
+.texto-apoio-grupo { font-size: 0.75rem; color: var(--text-secondary); line-height: 1.4; margin-bottom: 4px; }
 .lista-chips-datas { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; max-height: 120px; overflow-y: auto; }
-.chip-data-grupo { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 6px; background: var(--bg-primary); border: 1px solid var(--border-light); color: var(--text-primary); }
+.chip-data-grupo { font-size: 0.75rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; background: var(--bg-primary); border: 1px solid var(--border-light); color: var(--text-primary); }
 .chip-data-atual { background: var(--color-brand); color: var(--text-inverse); border-color: var(--color-brand); }
-.info-label { font-size: 11.5px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.3px; }
-.info-valor { font-size: 14px; font-weight: 500; color: var(--text-primary); word-break: break-word; }
-.info-valor.destaque { font-size: 15px; font-weight: 600; }
-.info-valor.codigo { font-family: monospace; font-size: 12px; color: var(--text-secondary); }
-.info-subvalor { font-size: 12.5px; color: var(--text-secondary); }
-.caixa-payload { margin: 4px 0 0 0; padding: 10px; background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 6px; font-size: 12px; color: var(--text-primary); overflow-x: auto; max-height: 160px; }
+.info-label { font-size: 0.7188rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.3px; }
+.info-valor { font-size: 0.875rem; font-weight: 500; color: var(--text-primary); word-break: break-word; }
+.info-valor.destaque { font-size: 0.9375rem; font-weight: 600; }
+.info-valor.codigo { font-family: monospace; font-size: 0.75rem; color: var(--text-secondary); }
+.info-subvalor { font-size: 0.7813rem; color: var(--text-secondary); }
+.caixa-payload { margin: 4px 0 0 0; padding: 10px; background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 6px; font-size: 0.75rem; color: var(--text-primary); overflow-x: auto; max-height: 160px; }
 .rodape-esquerda, .rodape-direita { display: flex; align-items: center; gap: 10px; }
-.btn-excluir { background: transparent; border: 1px solid var(--color-danger); color: var(--color-danger); font-weight: 600; font-size: 13px; cursor: pointer; padding: 8px 14px; border-radius: 6px; transition: background 0.2s; }
+.btn-excluir { background: transparent; border: 1px solid var(--color-danger); color: var(--color-danger); font-weight: 600; font-size: 0.8125rem; cursor: pointer; padding: 8px 14px; border-radius: 6px; transition: background 0.2s; }
 .btn-excluir:hover:not(:disabled) { background: rgba(239, 68, 68, 0.1); }
 .btn-excluir:disabled { opacity: 0.5; cursor: not-allowed; }
-.btn-editar { background: var(--bg-secondary); border: 1px solid var(--color-brand); color: var(--color-brand); font-weight: 600; font-size: 13.5px; cursor: pointer; padding: 8px 16px; border-radius: 6px; transition: all 0.2s; }
+.btn-editar { background: var(--bg-secondary); border: 1px solid var(--color-brand); color: var(--color-brand); font-weight: 600; font-size: 0.8438rem; cursor: pointer; padding: 8px 16px; border-radius: 6px; transition: all 0.2s; }
 .btn-editar:hover:not(:disabled) { background: var(--color-brand-light); }
 .btn-editar:disabled { opacity: 0.5; cursor: not-allowed; }
-.btn-fechar-rodape { background: var(--color-brand); border: none; color: var(--text-inverse); font-weight: 600; font-size: 13.5px; cursor: pointer; padding: 8px 20px; border-radius: 6px; }
+.btn-fechar-rodape { background: var(--color-brand); border: none; color: var(--text-inverse); font-weight: 600; font-size: 0.8438rem; cursor: pointer; padding: 8px 20px; border-radius: 6px; }
 .btn-fechar-rodape:hover:not(:disabled) { filter: brightness(0.95); }
 .btn-fechar-rodape:disabled { opacity: 0.5; cursor: not-allowed; }
 .aviso-cancelamento-lote { display: flex; flex-direction: column; gap: 12px; }
-.texto-principal-lote { margin: 0; font-size: 14.5px; color: var(--text-primary); line-height: 1.45; }
-.texto-secundario-lote { margin: 0; font-size: 13px; color: var(--text-secondary); line-height: 1.45; }
+.texto-principal-lote { margin: 0; font-size: 0.9063rem; color: var(--text-primary); line-height: 1.45; }
+.texto-secundario-lote { margin: 0; font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.45; }
 .caixa-datas-modal-cancelar { display: flex; flex-direction: column; gap: 6px; padding: 12px; border-radius: 8px; background: var(--bg-secondary); border: 1px solid var(--border-light); }
-.btn-voltar-lote { background: transparent; border: none; color: var(--text-secondary); font-weight: 600; font-size: 13.5px; cursor: pointer; padding: 8px 14px; border-radius: 6px; }
+.btn-voltar-lote { background: transparent; border: none; color: var(--text-secondary); font-weight: 600; font-size: 0.8438rem; cursor: pointer; padding: 8px 14px; border-radius: 6px; }
 .btn-voltar-lote:hover:not(:disabled) { background: var(--bg-hover); color: var(--text-primary); }
 .acoes-decisao-lote { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.btn-cancelar-apenas-uma { background: transparent; border: 1px solid var(--color-danger); color: var(--color-danger); font-weight: 600; font-size: 13px; cursor: pointer; padding: 8px 14px; border-radius: 6px; transition: background 0.2s; }
+.btn-cancelar-apenas-uma { background: transparent; border: 1px solid var(--color-danger); color: var(--color-danger); font-weight: 600; font-size: 0.8125rem; cursor: pointer; padding: 8px 14px; border-radius: 6px; transition: background 0.2s; }
 .btn-cancelar-apenas-uma:hover:not(:disabled) { background: rgba(239, 68, 68, 0.1); }
-.btn-cancelar-todo-grupo { background: var(--color-danger); border: none; color: #ffffff; font-weight: 700; font-size: 13.5px; cursor: pointer; padding: 8px 16px; border-radius: 6px; transition: filter 0.2s; }
+.btn-cancelar-todo-grupo { background: var(--color-danger); border: none; color: #ffffff; font-weight: 700; font-size: 0.8438rem; cursor: pointer; padding: 8px 16px; border-radius: 6px; transition: filter 0.2s; }
 .btn-cancelar-todo-grupo:hover:not(:disabled) { filter: brightness(0.92); }
 .btn-cancelar-apenas-uma:disabled, .btn-cancelar-todo-grupo:disabled { opacity: 0.5; cursor: not-allowed; }
+</style>
+
+<style>
+[data-bs-theme="dark"] .badge-grupo {
+  background: rgba(245, 158, 11, 0.22);
+  color: #fbbf24;
+}
+
+html[data-acessibilidade-contraste="alto"] .badge-grupo {
+  background: var(--sistec-ac-bg-elevado);
+  color: var(--sistec-ac-foco);
+  border: 1px solid var(--sistec-ac-foco);
+}
+
+html[data-acessibilidade-contraste="alto"] .btn-cancelar-todo-grupo {
+  background: var(--sistec-ac-erro);
+  color: var(--sistec-ac-texto-inverso);
+}
 </style>
